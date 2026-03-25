@@ -1,0 +1,13 @@
+streamlit
+fastapi
+uvicorn
+langchain
+langchain-community
+sentence-transformers
+faiss-cpu
+pymongo
+pypdf
+huggingface_hub
+python-dotenv
+pydantic
+requests

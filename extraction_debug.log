@@ -1,0 +1,21 @@
+
+--- New Extraction Request ---
+Response: {'error': 'https://api-inference.huggingface.co is no longer supported. Please use https://router.huggingface.co instead.'}
+
+--- New Extraction Request ---
+Response: {'error': 'API Error 410: {"error":"https://api-inference.huggingface.co is no longer supported. Please use https://router.huggingface.co instead."}'}
+
+--- New Extraction Request ---
+Response: {'error': '404: Not Found'}
+
+--- New Extraction Request ---
+Response: {'error': '404: Not Found'}
+
+--- New Extraction Request ---
+Response: {'error': '404: Not Found'}
+
+--- New Extraction Request ---
+Response: {'error': '404: Not Found'}
+
+--- New Extraction Request ---
+Response: {'error': '404: Not Found'}
